@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <h1 class="day"></h1>
+        <p class="date"></p>
+        <div class="searchContainer">
+          <input class="searchInput" type="text" placeholder="Search" />
+          <button class="searchBtn">
+            <img src="img/loop.svg" alt="Search" />
+          </button>
+        </div>
+        <div class="filterContainer">
+          <button class="allBtn btn">✔ All</button>
+          <button class="activeBtn btn">Active</button>
+          <button class="doneBtn btn">Completed</button>
+        </div>
+      </div>
+      <div class="formContainer">
+        <form id="todoForm">
+          <label for="description"></label>
+          <input
+            type="text"
+            id="description"
+            name="description"
+            placeholder="Description"
+          />
+          <input
+            class="dateContainer"
+            type="datetime-local"
+            name="dateTime"
+            placeholder="Date"
+          />
+          <div class="reminderContainer">
+            <span>Remind Me</span>
+            <label class="toggle">
+              <input type="checkbox" id="reminderToggle" />
+              <span class="track">
+                <span class="thumb">
+                  <svg class="check" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M5 13l4 4 10-10"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </span>
+              </span>
+            </label>
+          </div>
+          <div class="formButtons">
+            <input class="createTodo" type="submit" value="Create Todo" />
+            <button type="button" class="cancelBtn">Cancel</button>
+          </div>
+        </form>
+      </div>
+      <button class="openForm">
+        <img src="img/icon.svg" alt="Add task" />
+      </button>
+      <section class="todoContainer">
+        <ul class="todoList"></ul>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
